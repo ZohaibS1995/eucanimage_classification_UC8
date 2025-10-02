@@ -1,0 +1,1542 @@
+[
+    {
+        "_id": "EuCanImage:Brain_Cancer_Diagnosis_tool1",
+        "challenge_id": [
+            "ECI_UC0_Seg"
+        ],
+        "community_id": "EuCanImage",
+        "datalink": {
+            "attrs": [
+                "archive"
+            ],
+            "status": "ok",
+            "validation_date": "2025-06-26T11:36:04+00:00"
+        },
+        "participant_id": "tool1",
+        "type": "participant"
+    },
+    {
+        "id": "ECI_UC7_Class",
+        "participants": [
+            "tool1"
+        ]
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:sensitivity",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "sensitivity",
+            "stderr": 0.0,
+            "value": 0.5867801617037935
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:specificity",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "specificity",
+            "stderr": 0.0,
+            "value": 0.8053802334984055
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:precision",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "precision",
+            "stderr": 0.0,
+            "value": 0.6359485487514661
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:npv",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "npv",
+            "stderr": 0.0,
+            "value": 0.8334212310298336
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:accuracy",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "accuracy",
+            "stderr": 0.0,
+            "value": 0.6598599766627772
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:f1_score",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "f1_score",
+            "stderr": 0.0,
+            "value": 0.5918547094940466
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:balanced_accuracy",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "balanced_accuracy",
+            "stderr": 0.0,
+            "value": 0.5867801617037935
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:cohen_kappa",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "cohen_kappa",
+            "stderr": 0.0,
+            "value": 0.42553750475000196
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:weighted_cohen_kappa",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "weighted_cohen_kappa",
+            "stderr": 0.0,
+            "value": 0.511518744061605
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:matthews_corrcoef",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "matthews_corrcoef",
+            "stderr": 0.0,
+            "value": 0.4404051249626402
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:roc_auc_macro",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "roc_auc_macro",
+            "stderr": 0.0,
+            "value": 0.6960801976010996
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:pr_auc_macro",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "pr_auc_macro",
+            "stderr": 0.0,
+            "value": 0.6680543591171668
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:roc_auc",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "roc_auc",
+            "stderr": 0.0,
+            "value": 0.6960801976010996
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:pr_auc",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "pr_auc",
+            "stderr": 0.0,
+            "value": 0.6680543591171668
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:sensitivity_normal",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "sensitivity_normal",
+            "stderr": 0.0,
+            "value": 0.5542725173210161
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:specificity_normal",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "specificity_normal",
+            "stderr": 0.0,
+            "value": 0.8813427010148321
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:precision_normal",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "precision_normal",
+            "stderr": 0.0,
+            "value": 0.6122448979591837
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:npv_normal",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "npv_normal",
+            "stderr": 0.0,
+            "value": 0.8540090771558245
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:sensitivity_benign",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "sensitivity_benign",
+            "stderr": 0.0,
+            "value": 0.32018561484918795
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:specificity_benign",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "specificity_benign",
+            "stderr": 0.0,
+            "value": 0.9306313328137179
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:precision_benign",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "precision_benign",
+            "stderr": 0.0,
+            "value": 0.6079295154185022
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:npv_benign",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "npv_benign",
+            "stderr": 0.0,
+            "value": 0.8029589778076665
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:sensitivity_malignant",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "sensitivity_malignant",
+            "stderr": 0.0,
+            "value": 0.8858823529411765
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:specificity_malignant",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "specificity_malignant",
+            "stderr": 0.0,
+            "value": 0.6041666666666666
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:precision_malignant",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "precision_malignant",
+            "stderr": 0.0,
+            "value": 0.6876712328767123
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:npv_malignant",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "npv_malignant",
+            "stderr": 0.0,
+            "value": 0.8432956381260097
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:roc_auc_normal",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "roc_auc_normal",
+            "stderr": 0.0,
+            "value": 0.7178076091679242
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:roc_auc_benign",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "roc_auc_benign",
+            "stderr": 0.0,
+            "value": 0.6254084738314529
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:roc_auc_malignant",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "roc_auc_malignant",
+            "stderr": 0.0,
+            "value": 0.7450245098039215
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:pr_auc_normal",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "pr_auc_normal",
+            "stderr": 0.0,
+            "value": 0.6395597578151291
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:pr_auc_benign",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "pr_auc_benign",
+            "stderr": 0.0,
+            "value": 0.5495301438969722
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_tool1:pr_auc_malignant",
+        "challenge_id": "ECI_UC7_Class",
+        "community_id": "EuCanImage",
+        "metrics": {
+            "metric_id": "pr_auc_malignant",
+            "stderr": 0.0,
+            "value": 0.8150731756393994
+        },
+        "participant_id": "tool1",
+        "type": "assessment"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:sensitivity",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5867801617037935,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "sensitivity",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:sensitivity_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5542725173210161,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "sensitivity_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:sensitivity_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.32018561484918795,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "sensitivity_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:sensitivity_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8858823529411765,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "sensitivity_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:specificity",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8053802334984055,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "specificity",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:specificity_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8813427010148321,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "specificity_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:specificity_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.9306313328137179,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "specificity_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:specificity_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6041666666666666,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "specificity_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:precision",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6359485487514661,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "precision",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:precision_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6122448979591837,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "precision_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:precision_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6079295154185022,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "precision_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:precision_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6876712328767123,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "precision_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:npv",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8334212310298336,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "npv",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:npv_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8540090771558245,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "npv_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:npv_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8029589778076665,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "npv_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:npv_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8432956381260097,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "npv_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:accuracy",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6598599766627772,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "accuracy",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:balanced_accuracy",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5867801617037935,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "balanced_accuracy",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:f1_score",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5918547094940466,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "f1_score",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:balanced_accuracy",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5867801617037935,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "balanced_accuracy",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:cohen_kappa",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.42553750475000196,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "cohen_kappa",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:weighted_cohen_kappa",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.511518744061605,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "weighted_cohen_kappa",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:weighted_cohen_kappa",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.511518744061605,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "weighted_cohen_kappa",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:matthews_corrcoef",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.4404051249626402,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "matthews_corrcoef",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_macro",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6960801976010996,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_macro",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6960801976010996,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.7178076091679242,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6254084738314529,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.7450245098039215,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_macro",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6680543591171668,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_macro",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6680543591171668,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6395597578151291,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5495301438969722,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8150731756393994,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_macro",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6960801976010996,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_macro",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_macro",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6680543591171668,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_macro",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:sensitivity_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5542725173210161,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "sensitivity_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:sensitivity_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.32018561484918795,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "sensitivity_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:sensitivity_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8858823529411765,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "sensitivity_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:specificity_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8813427010148321,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "specificity_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:specificity_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.9306313328137179,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "specificity_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:specificity_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6041666666666666,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "specificity_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:precision_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6122448979591837,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "precision_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:precision_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6079295154185022,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "precision_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:precision_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6876712328767123,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "precision_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:npv_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8540090771558245,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "npv_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:npv_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8029589778076665,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "npv_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:npv_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8432956381260097,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "npv_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.7178076091679242,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6254084738314529,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:roc_auc_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.7450245098039215,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "roc_auc_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_normal",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.6395597578151291,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_normal",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_benign",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.5495301438969722,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_benign",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "EuCanImage:ECI_UC7_Class_ECI_UC7_Class_agg:pr_auc_malignant",
+        "challenges_ids": [
+            "ECI_UC7_Class"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.8150731756393994,
+                        "participant_id": "tool1"
+                    }
+                ],
+                "visualization": {
+                    "metric": "pr_auc_malignant",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    }
+]

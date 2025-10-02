@@ -1,0 +1,59 @@
+.command.run: line 284: TZ: unbound variable
+2025-10-02 11:10:06  INFO:Starting script
+2025-10-02 11:10:06  INFO:Using event: ECI_UC8_Class
+2025-10-02 11:10:06  INFO:Assessment data: ['assessment_results.json']
+2025-10-02 11:10:06  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:06  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:07  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:08  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:09  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:10  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:10  WARNING:No handles with labels found to put in legend.
+2025-10-02 11:10:10  INFO:Finished script successfully.

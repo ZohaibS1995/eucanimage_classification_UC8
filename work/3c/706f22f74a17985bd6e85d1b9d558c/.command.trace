@@ -1,0 +1,17 @@
+nextflow.trace/v2
+realtime=4280
+%cpu=1960
+cpu_model=AMD EPYC 7272 12-Core Processor
+rchar=111440615
+wchar=1546855
+syscr=25621
+syscw=284
+read_bytes=0
+write_bytes=1650688
+%mem=0
+vmem=1926768
+rss=91532
+peak_vmem=2332200
+peak_rss=91532
+vol_ctxt=25
+inv_ctxt=22

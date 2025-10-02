@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """
+Validation script for EuCanImage-style classification submissions.
+
+Checks the predictions CSV and its consistency with the ground-truth.
+Emits a small JSON summary if validation passes.
 """
+
 from __future__ import annotations
 
 import json
@@ -13,6 +18,7 @@ import numpy as np
 import os
 
 import JSON_templates
+
 
 # -----------------------------------------------------------------------------
 # CLI arguments
@@ -29,15 +35,16 @@ parser.add_argument("-p", "--participant_id", required=True,
 parser.add_argument("-e", "--event_id", required=True,
                     help="Benchmarking event id or name.")
 parser.add_argument("-g", "--goldstandard_file", required=True,
-                    help="Ground‑truth CSV containing 'image' and 'label' columns.")
+                    help="Ground-truth directory containing 'gt.csv' with 'image' and 'label' columns.")
 args = parser.parse_args()
+
 
 # -----------------------------------------------------------------------------
 # Helper utilities
 # -----------------------------------------------------------------------------
 
 def error(msg: str) -> None:
-    """Always exit with status 1 after printing *msg* prefixed by 'ERROR:'"""
+    """Always exit with status 1 after printing *msg* prefixed by 'ERROR:'"""
     sys.exit(f"ERROR: {msg}")
 
 
@@ -80,54 +87,47 @@ def main(cfg):
     # Ensure probability is numeric and within [0,1]
     try:
         pred_df["predicted_probability"] = pd.to_numeric(
-            pred_df["predicted_probability"], errors="raise")
+            pred_df["predicted_probability"], errors="raise"
+        )
     except Exception as exc:
         error(f"'predicted_probability' column must be numeric: {exc}")
-    if not ((pred_df["predicted_probability"] >= 0) & (pred_df["predicted_probability"] <= 1)).all():
-        bad_rows = pred_df.loc[
-            ~((pred_df["predicted_probability"] >= 0) & (pred_df["predicted_probability"] <= 1)),
-            ["image", "predicted_probability"]]
+
+    prob_ok = (pred_df["predicted_probability"] >= 0) & (pred_df["predicted_probability"] <= 1)
+    if not prob_ok.all():
+        bad_rows = pred_df.loc[~prob_ok, ["image", "predicted_probability"]]
         error(f"Probability values outside [0,1]:\n{bad_rows.to_string(index=False)}")
 
-    # Ensure label is integer 0/1
+    # Ensure label is integer (allowed values checked later against GT)
     try:
-        pred_df["predicted_label"] = pd.to_numeric(pred_df["predicted_label"], downcast="integer", errors="raise")
+        pred_df["predicted_label"] = pd.to_numeric(
+            pred_df["predicted_label"], downcast="integer", errors="raise"
+        )
     except Exception as exc:
-        error(f"'predicted_label' column must contain integers 0 or 1: {exc}")
-    if not pred_df["predicted_label"].isin([0, 1]).all():
-        bad_rows = pred_df.loc[~pred_df["predicted_label"].isin([0, 1]), ["image", "predicted_label"]]
-        error(f"Invalid label values (must be 0 or 1):\n{bad_rows.to_string(index=False)}")
+        error(f"'predicted_label' column must contain integer class labels: {exc}")
 
-    # Optional consistency check – comment out if not desired
-    inconsistent = pred_df.query(
-        "(predicted_probability >= 0.5 and predicted_label == 0) or (predicted_probability < 0.5 and predicted_label == 1)"
-    )
-    if not inconsistent.empty:
-        print(
-            f"WARNING: {len(inconsistent)} rows where hard label != probability threshold 0.5.\n"
-            f"         This is *not* an error – only informational.")
+    # (Defer any probability/label consistency warning until we know if it's binary)
 
     # ---------------------------------------------------------------------
-    # 3. Load ground‑truth and check correspondence
+    # 3. Load ground-truth and check correspondence
     # ---------------------------------------------------------------------
     gt_path = Path(os.path.join(cfg.goldstandard_file, "gt.csv"))
     if not gt_path.is_file():
-        error(f"Ground‑truth file '{gt_path}' does not exist or is not a file.")
+        error(f"Ground-truth file '{gt_path}' does not exist or is not a file.")
 
     try:
         gt_df = pd.read_csv(gt_path)
     except Exception as exc:
-        error(f"Cannot read ground‑truth CSV: {exc}")
+        error(f"Cannot read ground-truth CSV: {exc}")
 
     expected_gt_cols = ["image", "label"]
     if list(gt_df.columns[:2]) != expected_gt_cols:  # strict but catches common mistakes
-        error(f"Ground‑truth CSV must have columns {expected_gt_cols} as the first two columns.")
+        error(f"Ground-truth CSV must have columns {expected_gt_cols} as the first two columns.")
 
     gt_df["image"] = gt_df["image"].astype(str).str.strip()
 
     if gt_df["image"].duplicated().any():
         dupes = gt_df.loc[gt_df["image"].duplicated(), "image"].unique()
-        error(f"Duplicate image id(s) in ground‑truth CSV: {', '.join(dupes)}")
+        error(f"Duplicate image id(s) in ground-truth CSV: {', '.join(dupes)}")
 
     pred_set = set(pred_df["image"])
     gt_set   = set(gt_df["image"])
@@ -136,9 +136,41 @@ def main(cfg):
     extra_in_pred   = pred_set - gt_set
 
     if missing_in_pred:
-        error(f"{len(missing_in_pred)} image id(s) are present in GT but missing in predictions: {sorted(missing_in_pred)[:5]}…")
+        ex = sorted(missing_in_pred)
+        preview = f"{ex[:5]}…" if len(ex) > 5 else f"{ex}"
+        error(f"{len(missing_in_pred)} image id(s) are present in GT but missing in predictions: {preview}")
     if extra_in_pred:
-        error(f"{len(extra_in_pred)} extra image id(s) found in predictions but not in GT: {sorted(extra_in_pred)[:5]}…")
+        ex = sorted(extra_in_pred)
+        preview = f"{ex[:5]}…" if len(ex) > 5 else f"{ex}"
+        error(f"{len(extra_in_pred)} extra image id(s) found in predictions but not in GT: {preview}")
+
+    # -----------------------------------------------------------------
+    # 3a. Validate predicted labels against the GT label set
+    # -----------------------------------------------------------------
+    # Use string comparison to be robust to numeric vs string typing differences
+    allowed_labels = set(gt_df["label"].astype(str).unique())
+    bad_rows = pred_df.loc[
+        ~pred_df["predicted_label"].astype(str).isin(allowed_labels),
+        ["image", "predicted_label"]
+    ]
+    if not bad_rows.empty:
+        error(
+            "Invalid label values. Allowed labels (from GT) are "
+            f"{sorted(allowed_labels)}:\n"
+            f"{bad_rows.to_string(index=False, header=False)}"
+        )
+
+    # Optional consistency warning: only meaningful for binary tasks
+    if allowed_labels == {"0", "1"}:
+        inconsistent = pred_df.query(
+            "(predicted_probability >= 0.5 and predicted_label == 0) or "
+            "(predicted_probability < 0.5 and predicted_label == 1)"
+        )
+        if not inconsistent.empty:
+            print(
+                f"WARNING: {len(inconsistent)} rows where hard label != probability threshold 0.5.\n"
+                f"         This is *not* an error – only informational."
+            )
 
     # ---------------------------------------------------------------------
     # 4. Emit validation JSON

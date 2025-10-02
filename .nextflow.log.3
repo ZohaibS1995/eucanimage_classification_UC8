@@ -1,0 +1,171 @@
+Oct-02 10:22:54.809 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
+Oct-02 10:22:54.905 [main] INFO  nextflow.cli.CmdRun - N E X T F L O W  ~  version 23.10.1
+Oct-02 10:22:54.928 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/root/.nextflow/plugins; core-plugins: nf-amazon@2.1.4,nf-azure@1.3.3,nf-cloudcache@0.3.0,nf-codecommit@0.1.5,nf-console@1.0.6,nf-ga4gh@1.1.0,nf-google@1.8.3,nf-tower@1.6.3,nf-wave@1.0.1
+Oct-02 10:22:54.938 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Oct-02 10:22:54.939 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Oct-02 10:22:54.942 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.4.1 in 'deployment' mode
+Oct-02 10:22:54.953 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Oct-02 10:22:54.969 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/nextflow.config
+Oct-02 10:22:54.971 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/parameters_file.config
+Oct-02 10:22:54.972 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/nextflow.config
+Oct-02 10:22:54.972 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/parameters_file.config
+Oct-02 10:22:54.995 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `docker`
+Oct-02 10:22:55.711 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `docker`
+Oct-02 10:22:55.733 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [docker]
+Oct-02 10:22:55.767 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declararion
+Oct-02 10:22:55.786 [main] INFO  nextflow.cli.CmdRun - Launching `main.nf` [exotic_minsky] DSL2 - revision: 17f75be415
+Oct-02 10:22:55.787 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Oct-02 10:22:55.787 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Oct-02 10:22:55.796 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /root/.nextflow/secrets/store.json
+Oct-02 10:22:55.799 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@24a86066] - activable => nextflow.secret.LocalSecretsProvider@24a86066
+Oct-02 10:22:55.860 [main] DEBUG nextflow.Session - Session UUID: 51cd87e9-c6cd-4bed-a549-4e80191550c5
+Oct-02 10:22:55.861 [main] DEBUG nextflow.Session - Run name: exotic_minsky
+Oct-02 10:22:55.862 [main] DEBUG nextflow.Session - Executor pool size: 48
+Oct-02 10:22:55.869 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Oct-02 10:22:55.873 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=144; workQueue=LinkedBlockingQueue[10000]; allowCoreThreadTimeout=false
+Oct-02 10:22:55.903 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 23.10.1 build 5891
+  Created: 12-01-2024 22:01 UTC 
+  System: Linux 5.15.0-141-generic
+  Runtime: Groovy 3.0.19 on OpenJDK 64-Bit Server VM 11.0.28+6-post-Ubuntu-1ubuntu122.04.1
+  Encoding: UTF-8 (UTF-8)
+  Process: 2504370@a0523397601 [127.0.1.1]
+  CPUs: 48 - Mem: 251.7 GB (1.1 GB) - Swap: 8 GB (948.3 MB)
+Oct-02 10:22:55.931 [main] DEBUG nextflow.Session - Work-dir: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/work [ext2/ext3]
+Oct-02 10:22:55.931 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/bin
+Oct-02 10:22:55.941 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Oct-02 10:22:55.951 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Oct-02 10:22:55.996 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Oct-02 10:22:56.007 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 49; maxThreads: 1000
+Oct-02 10:22:56.071 [main] DEBUG nextflow.Session - Session start
+Oct-02 10:22:56.076 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/output_data/stats/trace.txt
+Oct-02 10:22:56.728 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Oct-02 10:22:56.736 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `help` -- Initialise it to a default value eg. `params.help = some_value`
+Oct-02 10:22:56.743 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `otherdir` -- Initialise it to a default value eg. `params.otherdir = some_value`
+Oct-02 10:22:56.745 [main] INFO  nextflow.Nextflow - 
+  ==============================================
+  BENCHMARKING PIPELINE IN OPENEBENCH
+  ==============================================
+      Input file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/input_data/participant_dir/predictions.csv
+      Benchmarking community = EuCanImage
+Challenges ids: ECI_UC7_Class
+Participant id : tool1
+Gold standard dataset DIR: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/input_data/goldstandard_dir
+Validation result JSON file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/output_data/validated_result.json
+         Assessment results JSON files: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/output_data/assessment_results.json
+Consolidation result JSON file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/output_data/consolidated_result.json
+      Benchmark datasets DIR: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/output_data
+      Nextflow statistics DIR: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/output_data/stats
+         Benchmarking event: ECI_UC7_Class
+   Minimal aggregation data template JSON file: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/input_data/minimal_aggregation_template.json
+// Public reference data DIR: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/input_data/public_ref_dir
+      // Community-specific results DIR: null
+
+
+Oct-02 10:22:56.893 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:validation` matches process validation
+Oct-02 10:22:56.903 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Oct-02 10:22:56.904 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Oct-02 10:22:56.912 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Oct-02 10:22:56.917 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=48; memory=251.7 GB; capacity=48; pollInterval=100ms; dumpInterval=5m
+Oct-02 10:22:56.920 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Oct-02 10:22:57.052 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:compute_metrics` matches process compute_metrics
+Oct-02 10:22:57.054 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Oct-02 10:22:57.054 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Oct-02 10:22:57.067 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:benchmark_consolidation` matches process benchmark_consolidation
+Oct-02 10:22:57.069 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Oct-02 10:22:57.069 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Oct-02 10:22:57.076 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: compute_metrics, benchmark_consolidation, validation
+Oct-02 10:22:57.077 [main] DEBUG nextflow.Session - Igniting dataflow network (6)
+Oct-02 10:22:57.084 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > validation
+Oct-02 10:22:57.085 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > compute_metrics
+Oct-02 10:22:57.086 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > benchmark_consolidation
+Oct-02 10:22:57.087 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_1f5a3ce86072ad02: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/main.nf
+Oct-02 10:22:57.087 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Oct-02 10:22:57.088 [main] DEBUG nextflow.Session - Session await
+Oct-02 10:22:57.359 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Oct-02 10:22:57.367 [Task submitter] INFO  nextflow.Session - [b7/729fa9] Submitted process > validation (Validating input file format)
+Oct-02 10:22:59.138 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: validation (Validating input file format); status: COMPLETED; exit: 0; error: -; workDir: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/work/b7/729fa9398617ce8918f1e18f1ff6ff]
+Oct-02 10:22:59.176 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=144; workQueue=LinkedBlockingQueue[10000]; allowCoreThreadTimeout=false
+Oct-02 10:22:59.207 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Oct-02 10:22:59.209 [Task submitter] INFO  nextflow.Session - [7d/8c30d8] Submitted process > compute_metrics (Computing benchmark metrics for submitted data)
+Oct-02 10:23:01.794 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: compute_metrics (Computing benchmark metrics for submitted data); status: COMPLETED; exit: 0; error: -; workDir: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/work/7d/8c30d836d5ae1c45ca5b1a10094f5b]
+Oct-02 10:23:01.820 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Oct-02 10:23:01.821 [Task submitter] INFO  nextflow.Session - [bc/7f5efd] Submitted process > benchmark_consolidation (Performing benchmark assessment and building plots)
+Oct-02 10:23:04.176 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: benchmark_consolidation (Performing benchmark assessment and building plots); status: COMPLETED; exit: 1; error: -; workDir: /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/work/bc/7f5efda3dc4b34fbf6bf919f7c3258]
+Oct-02 10:23:04.179 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=benchmark_consolidation (Performing benchmark assessment and building plots); work-dir=/home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/work/bc/7f5efda3dc4b34fbf6bf919f7c3258
+  error [nextflow.exception.ProcessFailedException]: Process `benchmark_consolidation (Performing benchmark assessment and building plots)` terminated with an error exit status (1)
+Oct-02 10:23:04.190 [Task monitor] ERROR nextflow.processor.TaskProcessor - Error executing process > 'benchmark_consolidation (Performing benchmark assessment and building plots)'
+
+Caused by:
+  Process `benchmark_consolidation (Performing benchmark assessment and building plots)` terminated with an error exit status (1)
+
+Command executed:
+
+  python /app/aggregation.py -a assessment_results.json -e ECI_UC7_Class -o output_data -t minimal_aggregation_template.json
+  python /app/merge_data_model_files.py -m assessment_results.json -v validated_result.json -c ECI_UC7_Class -a output_data -o "consolidated_result.json"
+
+Command exit status:
+  1
+
+Command output:
+  HERE ['assessment_results.json'] output_data
+
+Command error:
+  .command.run: line 284: TZ: unbound variable
+  2025-10-02 10:23:03  INFO:Starting script
+  2025-10-02 10:23:03  INFO:Using event: ECI_UC7_Class
+  2025-10-02 10:23:03  INFO:Assessment data: ['assessment_results.json']
+  2025-10-02 10:23:03  ERROR:Expecting value: line 171 column 3 (char 3417)
+  Traceback (most recent call last):
+    File "/app/aggregation.py", line 366, in <module>
+      main(options)
+    File "/app/aggregation.py", line 115, in main
+      aggregation_template, community_id, event, challenge_id, metrics_ids)
+    File "/app/aggregation.py", line 262, in load_aggregation_template
+      template = json.load(t)
+    File "/usr/local/lib/python3.7/json/__init__.py", line 296, in load
+      parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+    File "/usr/local/lib/python3.7/json/__init__.py", line 348, in loads
+      return _default_decoder.decode(s)
+    File "/usr/local/lib/python3.7/json/decoder.py", line 337, in decode
+      obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+    File "/usr/local/lib/python3.7/json/decoder.py", line 355, in raw_decode
+      raise JSONDecodeError("Expecting value", s, err.value) from None
+  json.decoder.JSONDecodeError: Expecting value: line 171 column 3 (char 3417)
+  HERE ['assessment_results.json'] output_data
+  Traceback (most recent call last):
+    File "/app/aggregation.py", line 371, in <module>
+      raise e
+    File "/app/aggregation.py", line 366, in <module>
+      main(options)
+    File "/app/aggregation.py", line 115, in main
+      aggregation_template, community_id, event, challenge_id, metrics_ids)
+    File "/app/aggregation.py", line 262, in load_aggregation_template
+      template = json.load(t)
+    File "/usr/local/lib/python3.7/json/__init__.py", line 296, in load
+      parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+    File "/usr/local/lib/python3.7/json/__init__.py", line 348, in loads
+      return _default_decoder.decode(s)
+    File "/usr/local/lib/python3.7/json/decoder.py", line 337, in decode
+      obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+    File "/usr/local/lib/python3.7/json/decoder.py", line 355, in raw_decode
+      raise JSONDecodeError("Expecting value", s, err.value) from None
+  json.decoder.JSONDecodeError: Expecting value: line 171 column 3 (char 3417)
+
+Work dir:
+  /home/zohaib/Downloads/eucanimage_dockers_final/eucanimage_classification/work/bc/7f5efda3dc4b34fbf6bf919f7c3258
+
+Tip: you can replicate the issue by changing to the process work dir and entering the command `bash .command.run`
+Oct-02 10:23:04.194 [main] DEBUG nextflow.Session - Session await > all processes finished
+Oct-02 10:23:04.195 [Task monitor] DEBUG nextflow.Session - Session aborted -- Cause: Process `benchmark_consolidation (Performing benchmark assessment and building plots)` terminated with an error exit status (1)
+Oct-02 10:23:04.210 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Oct-02 10:23:04.213 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Oct-02 10:23:04.225 [main] INFO  nextflow.script.BaseScript - Oops .. something went wrong
+Oct-02 10:23:04.233 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=2; failedCount=1; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=2.1s; failedDuration=2.3s; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=1; peakMemory=0; ]
+Oct-02 10:23:04.233 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Oct-02 10:23:04.237 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Oct-02 10:23:04.866 [main] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Oct-02 10:23:04.961 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Oct-02 10:23:04.974 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

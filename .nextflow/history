@@ -9,3 +9,8 @@
 2025-08-11 14:28:09	5.6s	loving_curie	ERR	17f75be415bf9cbdf5a31332e9899327	c93b2e65-8184-4db6-982d-229d16fab19c	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
 2025-08-11 14:40:07	8.1s	crazy_jang	ERR	17f75be415bf9cbdf5a31332e9899327	35847312-39b0-4771-88c0-6d86591287da	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
 2025-08-11 14:56:53	8.7s	silly_stone	OK	17f75be415bf9cbdf5a31332e9899327	cf36a21a-17c8-406f-8803-222d7ad6b119	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
+2025-10-02 10:09:11	5.4s	furious_murdock	ERR	17f75be415bf9cbdf5a31332e9899327	c9bbfcf5-2445-43a0-a862-9d155bccb676	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
+2025-10-02 10:22:55	10s	exotic_minsky	ERR	17f75be415bf9cbdf5a31332e9899327	51cd87e9-c6cd-4bed-a549-4e80191550c5	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
+2025-10-02 10:54:13	8s	hopeful_mestorf	ERR	17f75be415bf9cbdf5a31332e9899327	f6d9fdf1-016c-4f6a-a5fa-f4a824a687db	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
+2025-10-02 11:04:05	11.9s	peaceful_panini	OK	17f75be415bf9cbdf5a31332e9899327	5a93395e-2578-458f-919a-a60544bdc4cf	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
+2025-10-02 11:10:00	11.4s	prickly_majorana	OK	17f75be415bf9cbdf5a31332e9899327	626cb498-2173-4a82-894a-08b12e1b3958	nextflow run main.nf -profile docker -c parameters_file.config --participant_id tool1
